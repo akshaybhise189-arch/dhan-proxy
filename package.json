@@ -1,16 +1,9 @@
 {
   "name": "dhan-proxy",
-  "version": "1.0.0",
-  "description": "Dhan API CORS Proxy",
+  "version": "2.0.0",
+  "description": "Dhan API CORS Proxy — Multi Scanner",
   "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5"
-  },
-  "engines": {
-    "node": ">=18"
-  }
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.2", "cors": "^2.8.5" },
+  "engines": { "node": ">=18" }
 }
